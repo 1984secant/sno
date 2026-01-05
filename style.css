@@ -8,7 +8,7 @@ body {
 }
 
 main {
-  background: linear-gradient(to bottom, #2d91c2 0%, #1e528e 100%);
+  background: linear-gradient(to bottom, #918ebe 0%, #554494 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -33,7 +33,7 @@ h1 {
 
 .snow {
   animation: fall ease-in infinite, sway ease-in-out infinite;
-  color: rgb(193, 228, 241);
+  color: rgb(193, 198, 241);
   position: absolute;
 }
 
